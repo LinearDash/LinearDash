@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="brickbreaker.svg?v=2" alt="A pixel brick breaker that plays itself forever" width="100%">
+<img src="brickbreaker-tall.svg" alt="A pixel brick breaker that plays itself forever" width="100%">
 
 # Hey, I'm Sandesh 👋
 
