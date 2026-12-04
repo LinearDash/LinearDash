@@ -1,14 +1,4 @@
-<div align="center">
-
-<img src="brickbreaker-tall.svg" alt="A pixel brick breaker that plays itself forever" width="100%">
-
-# Hey, I'm Sandesh 👋
-
-**Itch → code → fixed. Building things I actually use.**
-
-📍 Pokhara, Nepal
-
-</div>
+<img src="brickbreaker-hero.svg" alt="Sandesh Adhikari - Itch → code → fixed. Building things I actually use. Pokhara, Nepal. A pixel brick breaker plays itself forever behind the text." width="100%">
 
 ## About
 
